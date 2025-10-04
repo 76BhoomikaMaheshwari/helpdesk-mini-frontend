@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelpDesk Mini</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>HelpDesk Mini</h1>
+    <form id="ticketForm">
+      <input type="text" id="title" placeholder="Ticket Title" required>
+      <textarea id="description" placeholder="Ticket Description" required></textarea>
+      <button type="submit">Add Ticket</button>
+    </form>
+
+    <h2>Tickets</h2>
+    <ul id="ticketsList"></ul>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
